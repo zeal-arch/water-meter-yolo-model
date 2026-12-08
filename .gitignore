@@ -1,0 +1,26 @@
+# Training images under training/data/ are large binaries (and photos) — track only CSVs and .gitkeep
+training/data/**/*.jpg
+training/data/**/*.jpeg
+training/data/**/*.png
+
+# Training checkpoint files — large, not needed in git
+training/*/models/*.pth
+
+# Working documents: never in git
+docs/*.xlsx
+docs/*.pdf
+
+# Private data (photos, names, phone numbers): never in git
+private/
+
+# Tests are not part of this repository
+tests/
+
+# Two models are too big for git (GitHub refuses files over 100 MB); they are in the Release "models-v1" (scripts/get_models.sh).
+
+src/models/screen_check.onnx
+src/models/photo_quality_fastai
+
+#postamn api tests
+/postman/collections/*.json
+__pycache__/
