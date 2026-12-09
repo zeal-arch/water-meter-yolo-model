@@ -8,6 +8,13 @@ reading, or with a reason why it could not read it.
 **Rule: refuse rather than guess.** A wrong reading is worse than no reading. If the photo is not clear enough, the
 service says so and asks for a new photo.
 
+## What the model sees
+
+<p align="center"><img src="architecture/example_reading.jpg" alt="A water meter photo with the counter found and each wheel read" width="600"></p>
+
+Blue box: the counter it found. Green boxes: each wheel, with the digit and how sure the model is (out of 100). Red
+box: the last wheel is red, so it shows tenths and the reading gets a decimal point: **017095.6**.
+
 ## What it needs
 
 - A computer with **Python 3.12** and about **2 GB of free memory**. No graphics card is needed.

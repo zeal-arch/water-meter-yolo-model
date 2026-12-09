@@ -20,6 +20,10 @@ flowchart TD
     H -- black --> R2[SUCCESS 0097574]
 ```
 
+An example: steps 4 to 6 on a real photo.
+
+<p align="center"><img src="example_reading.jpg" alt="A water meter photo with the counter found and each wheel read" width="600"></p>
+
 ## The steps
 
 **1. Screen check.** Some people send a photo of a phone or computer screen, or a number written on paper, instead of
